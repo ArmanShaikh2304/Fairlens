@@ -63,4 +63,4 @@ python app/main.py
 
 ## 📄 License
 
-MIT License — Built for Hackathon 2024
+MIT License — Built for Hackathon 2026
