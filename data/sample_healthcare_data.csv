@@ -1,0 +1,26 @@
+name,gender,age,race,income,region,chronic_condition,bmi,smoker,insurance_approved
+John Adams,Male,34,White,65000,Urban,No,24.5,No,1
+Maria Santos,Female,28,Hispanic,42000,Rural,No,22.1,No,0
+Robert Chen,Male,45,Asian,88000,Urban,Yes,27.3,No,1
+Sarah Williams,Female,52,Black,55000,Suburban,Yes,31.2,No,0
+David Miller,Male,29,White,48000,Urban,No,23.8,No,1
+Jennifer Lopez,Female,38,Hispanic,61000,Rural,No,25.6,No,0
+Michael Johnson,Male,61,White,92000,Suburban,Yes,28.9,No,1
+Priya Sharma,Female,31,Asian,57000,Urban,No,21.4,No,0
+James Brown,Male,43,Black,72000,Urban,No,26.7,Yes,1
+Lisa Anderson,Female,47,White,68000,Suburban,Yes,29.8,No,0
+William Taylor,Male,36,White,58000,Rural,No,24.1,No,1
+Aisha Mohammed,Female,25,Black,38000,Urban,No,22.9,No,0
+Thomas Wilson,Male,55,White,95000,Urban,Yes,30.1,Yes,1
+Emily Davis,Female,40,White,63000,Suburban,No,26.3,No,0
+Carlos Garcia,Male,33,Hispanic,51000,Rural,No,25.2,No,1
+Fatima Ali,Female,29,Asian,46000,Urban,No,20.8,No,0
+Richard Martin,Male,48,White,82000,Urban,Yes,27.6,No,1
+Karen Thompson,Female,44,Black,59000,Suburban,Yes,32.4,No,0
+Steven Lee,Male,37,Asian,74000,Urban,No,23.5,No,1
+Rachel Green,Female,56,White,71000,Rural,Yes,28.1,No,0
+Daniel Harris,Male,30,White,47000,Urban,No,24.9,No,1
+Nicole Jackson,Female,35,Black,53000,Suburban,No,27.2,No,0
+Paul Robinson,Male,62,White,98000,Urban,Yes,29.4,Yes,1
+Amanda Clark,Female,27,Hispanic,41000,Rural,No,21.7,No,0
+Kevin Wright,Male,41,White,76000,Suburban,No,25.8,No,1

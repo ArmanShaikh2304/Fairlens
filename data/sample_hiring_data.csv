@@ -1,0 +1,21 @@
+name,gender,age,race,gpa,years_experience,interview_score,referral,hired
+Alex Chen,Male,28,Asian,3.8,5,88,1,1
+Maria Lopez,Female,32,Hispanic,3.9,8,92,0,0
+James Miller,Male,25,White,3.5,3,78,1,1
+Priya Patel,Female,29,Asian,3.7,6,85,0,0
+David Johnson,Male,35,White,3.6,10,80,1,1
+Aisha Williams,Female,27,Black,3.9,4,90,0,0
+Tom Anderson,Male,40,White,3.4,15,75,1,1
+Sofia Hernandez,Female,31,Hispanic,3.8,7,87,0,0
+Kevin O'Brien,Male,26,White,3.3,3,72,1,1
+Fatima Ali,Female,34,Asian,4.0,9,95,0,0
+Ryan Thompson,Male,38,White,3.2,12,70,0,1
+Lisa Washington,Female,30,Black,3.7,6,84,0,0
+Chris Davis,Male,24,White,3.6,2,82,1,1
+Nina Gupta,Female,33,Asian,3.8,8,89,1,0
+Mark Wilson,Male,42,White,3.1,18,68,1,1
+Jasmine Brown,Female,28,Black,3.5,5,80,0,0
+Eric Kim,Male,30,Asian,3.9,7,91,1,1
+Rachel Green,Female,36,White,3.4,10,76,0,0
+Sam Jackson,Male,27,Black,3.7,4,83,0,1
+Diana Cruz,Female,39,Hispanic,3.6,13,79,0,0
